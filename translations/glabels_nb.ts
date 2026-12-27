@@ -5,7 +5,7 @@
     <name>AboutDialog</name>
     <message>
         <source>About gLabels</source>
-        <translation>Om glabels</translation>
+        <translation>Om gLabels</translation>
     </message>
     <message>
         <source>&amp;License</source>
@@ -24,43 +24,43 @@
     <name>Color name</name>
     <message>
         <source>Light Scarlet Red</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys skarlagenrød</translation>
     </message>
     <message>
         <source>Light Orange</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys oransje</translation>
     </message>
     <message>
         <source>Light Butter</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys smørgul</translation>
     </message>
     <message>
         <source>Light Chameleon</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys kameleongrønn</translation>
     </message>
     <message>
         <source>Light Sky Blue</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys himmelblå</translation>
     </message>
     <message>
         <source>Light Plum</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys plommelilla</translation>
     </message>
     <message>
         <source>Light Chocolate</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys sjokoladebrun</translation>
     </message>
     <message>
         <source>Light Aluminum 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys aluminium 1</translation>
     </message>
     <message>
         <source>Light Aluminum 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys aluminium 2</translation>
     </message>
     <message>
         <source>Scarlet Red</source>
-        <translation type="unfinished"></translation>
+        <translation>Skarlagenrød</translation>
     </message>
     <message>
         <source>Orange</source>
@@ -68,67 +68,67 @@
     </message>
     <message>
         <source>Butter</source>
-        <translation type="unfinished"></translation>
+        <translation>Smørgul</translation>
     </message>
     <message>
         <source>Chameleon</source>
-        <translation type="unfinished"></translation>
+        <translation>Kameleongrønn</translation>
     </message>
     <message>
         <source>Sky Blue</source>
-        <translation type="unfinished"></translation>
+        <translation>Himmelblå</translation>
     </message>
     <message>
         <source>Plum</source>
-        <translation type="unfinished"></translation>
+        <translation>Plommelilla</translation>
     </message>
     <message>
         <source>Chocolate</source>
-        <translation type="unfinished"></translation>
+        <translation>Sjokoladebrun</translation>
     </message>
     <message>
         <source>Aluminum 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Aluminium 1</translation>
     </message>
     <message>
         <source>Aluminum 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Aluminium 2</translation>
     </message>
     <message>
         <source>Dark Scarlet Red</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk skarlagenrød</translation>
     </message>
     <message>
         <source>Dark Orange</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk oransje</translation>
     </message>
     <message>
         <source>Dark Butter</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk smørgul</translation>
     </message>
     <message>
         <source>Dark Chameleon</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk kameleongrønn</translation>
     </message>
     <message>
         <source>Dark Sky Blue</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk himmelblå</translation>
     </message>
     <message>
         <source>Dark Plum</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk plommelilla</translation>
     </message>
     <message>
         <source>Dark Chocolate</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk sjokoladebrun</translation>
     </message>
     <message>
         <source>Dark Aluminum 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk aluminium 1</translation>
     </message>
     <message>
         <source>Dark Aluminum 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk aluminium 2</translation>
     </message>
     <message>
         <source>Black</source>
@@ -136,31 +136,31 @@
     </message>
     <message>
         <source>Very Dark Gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Svært mørk grå</translation>
     </message>
     <message>
         <source>Darker Gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørkere grå</translation>
     </message>
     <message>
         <source>Dark Gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Mørk grå</translation>
     </message>
     <message>
         <source>Medium Gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Middels grå</translation>
     </message>
     <message>
         <source>Light Gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Lys grå</translation>
     </message>
     <message>
         <source>Lighter Gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Lysere grå</translation>
     </message>
     <message>
         <source>Very Light Gray</source>
-        <translation type="unfinished"></translation>
+        <translation>Svært lys grå</translation>
     </message>
     <message>
         <source>White</source>
@@ -186,31 +186,31 @@
     </message>
     <message>
         <source>Text: Comma Separated Values (CSV), keys on line 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst: kommaseparerte verdier (CSV), nøkler på linje 1</translation>
     </message>
     <message>
         <source>Text: Tab Separated Values (TSV)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst: tabulatorseparerte verdier (TSV)</translation>
     </message>
     <message>
         <source>Text: Tab Separated Values (TSV), keys on line 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst: tabulatorseparerte verdier (TSV), nøkler på linje 1</translation>
     </message>
     <message>
         <source>Text: Colon Separated Values</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst: kolonseparerte verdier</translation>
     </message>
     <message>
         <source>Text: Colon Separated Values, keys on line 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst: kolonseparerte verdier, nøkler på linje 1</translation>
     </message>
     <message>
         <source>Text: Semicolon Separated Values</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst: semikolonseparerte verdier</translation>
     </message>
     <message>
         <source>Text: Semicolon Separated Values, keys on line 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekst: semikolonseparerte verdier, nøkler på linje 1</translation>
     </message>
 </context>
 <context>
@@ -250,7 +250,7 @@
     </message>
     <message>
         <source>Location</source>
-        <translation>Lokasjon</translation>
+        <translation>Plassering</translation>
     </message>
     <message>
         <source>Format:</source>
@@ -258,11 +258,11 @@
     </message>
     <message>
         <source>Location:</source>
-        <translation>Lokasjon:</translation>
+        <translation>Plassering:</translation>
     </message>
     <message>
         <source>Records</source>
-        <translation type="unfinished"></translation>
+        <translation>Poster</translation>
     </message>
     <message>
         <source>Select all</source>
@@ -297,7 +297,7 @@
     </message>
     <message>
         <source>Line spacing:</source>
-        <translation type="unfinished"></translation>
+        <translation>Linjeavstand:</translation>
     </message>
     <message>
         <source>Wrap mode:</source>
@@ -317,7 +317,7 @@
     </message>
     <message>
         <source>Allow printing to shrink text to fit object</source>
-        <translation type="unfinished"></translation>
+        <translation>La utskriften krympe teksten så den passer i objektet</translation>
     </message>
     <message>
         <source>Font</source>
@@ -341,7 +341,7 @@
     </message>
     <message>
         <source>Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Redigering</translation>
     </message>
     <message>
         <source>Barcode</source>
@@ -389,7 +389,7 @@
     </message>
     <message>
         <source>Line/Fill</source>
-        <translation>Linje/Fyll</translation>
+        <translation>Linje/fyll</translation>
     </message>
     <message>
         <source>Line</source>
@@ -405,7 +405,7 @@
     </message>
     <message>
         <source>Position/Size</source>
-        <translation>Posisjon/Størrelse</translation>
+        <translation>Posisjon/størrelse</translation>
     </message>
     <message>
         <source>Position</source>
@@ -433,11 +433,11 @@
     </message>
     <message>
         <source>Original size:</source>
-        <translation>Original størrelse:</translation>
+        <translation>Opprinnelig størrelse:</translation>
     </message>
     <message>
         <source>Reset</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilbakestill</translation>
     </message>
     <message>
         <source>Lock aspect ratio</source>
@@ -453,11 +453,11 @@
     </message>
     <message>
         <source>X offset:</source>
-        <translation>X-avstand:</translation>
+        <translation>X-forskyvning:</translation>
     </message>
     <message>
         <source>Y offset:</source>
-        <translation>Y-avstand:</translation>
+        <translation>Y-forskyvning:</translation>
     </message>
     <message>
         <source>Opacity:</source>
@@ -472,7 +472,7 @@
     </message>
     <message>
         <source>Locale</source>
-        <translation>Lokalitet</translation>
+        <translation>Region</translation>
     </message>
     <message>
         <source>Select locale specific behavior.</source>
@@ -500,7 +500,7 @@
     </message>
     <message>
         <source>Picas</source>
-        <translation type="unfinished"></translation>
+        <translation>Picas</translation>
     </message>
 </context>
 <context>
@@ -511,15 +511,15 @@
     </message>
     <message>
         <source>Page</source>
-        <translation type="unfinished"></translation>
+        <translation>Side</translation>
     </message>
     <message>
         <source>of</source>
-        <translation type="unfinished"></translation>
+        <translation>av</translation>
     </message>
     <message>
         <source>nn</source>
-        <translation type="unfinished"></translation>
+        <translation>nn</translation>
     </message>
     <message>
         <source>Copies</source>
@@ -543,15 +543,15 @@
     </message>
     <message>
         <source>print outlines</source>
-        <translation type="unfinished"></translation>
+        <translation>skriv ut omriss</translation>
     </message>
     <message>
         <source>print crop marks</source>
-        <translation type="unfinished"></translation>
+        <translation>skriv ut skjæremerker</translation>
     </message>
     <message>
         <source>print in reverse (i.e. a mirror image)</source>
-        <translation type="unfinished"></translation>
+        <translation>skriv ut speilvendt</translation>
     </message>
     <message>
         <source>Print</source>
@@ -570,7 +570,7 @@
     </message>
     <message>
         <source>Vendor:</source>
-        <translation>Forhandler:</translation>
+        <translation>Produsent:</translation>
     </message>
     <message>
         <source>TextLabel</source>
@@ -578,7 +578,7 @@
     </message>
     <message>
         <source>Part #:</source>
-        <translation>Del #:</translation>
+        <translation>Varenummer:</translation>
     </message>
     <message>
         <source>Description:</source>
@@ -590,7 +590,7 @@
     </message>
     <message>
         <source>Label size:</source>
-        <translation>Størrelse på etikett:</translation>
+        <translation>Etikettstørrelse:</translation>
     </message>
     <message>
         <source>Layout:</source>
@@ -602,7 +602,7 @@
     </message>
     <message>
         <source>Change product</source>
-        <translation type="unfinished"></translation>
+        <translation>Bytt produkt</translation>
     </message>
     <message>
         <source>Orientation</source>
@@ -610,7 +610,7 @@
     </message>
     <message>
         <source>Select horizontal or vertical orientation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg liggende eller stående retning.</translation>
     </message>
     <message>
         <source>Horizontal orientation</source>
@@ -622,14 +622,14 @@
     </message>
     <message>
         <source>Similar Products</source>
-        <translation type="unfinished"></translation>
+        <translation>Lignende produkter</translation>
     </message>
 </context>
 <context>
     <name>SelectProductDialog</name>
     <message>
         <source>gLabels - Select Product</source>
-        <translation type="unfinished"></translation>
+        <translation>gLabels - Velg produkt</translation>
     </message>
     <message>
         <source>Search all</source>
@@ -637,19 +637,19 @@
     </message>
     <message>
         <source>Search</source>
-        <translation type="unfinished"></translation>
+        <translation>Søk</translation>
     </message>
     <message>
         <source>Filter by paper size</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrer etter papirstørrelse</translation>
     </message>
     <message>
         <source>ISO sizes</source>
-        <translation type="unfinished"></translation>
+        <translation>ISO-størrelser</translation>
     </message>
     <message>
         <source>US sizes</source>
-        <translation type="unfinished"></translation>
+        <translation>Amerikanske størrelser</translation>
     </message>
     <message>
         <source>Other</source>
@@ -657,7 +657,7 @@
     </message>
     <message>
         <source>Filter by category</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrer etter kategori</translation>
     </message>
     <message>
         <source>All</source>
@@ -665,19 +665,19 @@
     </message>
     <message>
         <source>Selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Valgte</translation>
     </message>
     <message>
         <source>Search entire product database.</source>
-        <translation type="unfinished"></translation>
+        <translation>Søk i hele produktdatabasen.</translation>
     </message>
     <message>
         <source>Recent</source>
-        <translation>Nylig</translation>
+        <translation>Nylige</translation>
     </message>
     <message>
         <source>Select from recently used products.</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg blant nylig brukte produkter.</translation>
     </message>
     <message>
         <source>&amp;Cancel</source>
@@ -692,7 +692,7 @@
     </message>
     <message>
         <source>Welcome to gLabels.  Let&apos;s get started:</source>
-        <translation type="unfinished"></translation>
+        <translation>Velkommen til gLabels. La oss komme i gang:</translation>
     </message>
     <message>
         <source>New Project</source>
@@ -700,7 +700,7 @@
     </message>
     <message>
         <source>Create a new blank gLabels project</source>
-        <translation type="unfinished"></translation>
+        <translation>Opprett et nytt, tomt gLabels-prosjekt</translation>
     </message>
     <message>
         <source>Open Project</source>
@@ -708,7 +708,7 @@
     </message>
     <message>
         <source>Open an existing gLabels project</source>
-        <translation type="unfinished"></translation>
+        <translation>Åpne et eksisterende gLabels-prosjekt</translation>
     </message>
 </context>
 <context>
@@ -719,11 +719,11 @@
     </message>
     <message>
         <source>You have completed the gLabels Product Template Designer.  If you wish to accept and save your product template, click &quot;Save.&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Du er ferdig med gLabels-veiviseren for produktmaler. Klikk «Lagre» hvis du vil godta og lagre produktmalen.</translation>
     </message>
     <message>
         <source>Otherwise, you may click &quot;Cancel&quot; to abandon your design or &quot;Back&quot; to review or continue editing this product template.</source>
-        <translation type="unfinished"></translation>
+        <translation>Du kan også klikke «Avbryt» for å forkaste utkastet, eller «Tilbake» for å se over eller fortsette å redigere produktmalen.</translation>
     </message>
 </context>
 <context>
@@ -738,23 +738,23 @@
     </message>
     <message>
         <source>1. Outer radius:</source>
-        <translation type="unfinished"></translation>
+        <translation>1. Ytre radius:</translation>
     </message>
     <message>
         <source>4. Clipping height:</source>
-        <translation type="unfinished"></translation>
+        <translation>4. Klippehøyde:</translation>
     </message>
     <message>
         <source>2. Inner radius:</source>
-        <translation type="unfinished"></translation>
+        <translation>2. Indre radius:</translation>
     </message>
     <message>
         <source>3. Clipping width:</source>
-        <translation type="unfinished"></translation>
+        <translation>3. Klippebredde:</translation>
     </message>
     <message>
         <source>5. Waste:</source>
-        <translation type="unfinished"></translation>
+        <translation>5. Skjæremonn:</translation>
     </message>
 </context>
 <context>
@@ -765,7 +765,7 @@
     </message>
     <message>
         <source>2. Height:</source>
-        <translation type="unfinished"></translation>
+        <translation>2. Høyde:</translation>
     </message>
     <message>
         <source>1. Width:</source>
@@ -773,7 +773,7 @@
     </message>
     <message>
         <source>3. Waste:</source>
-        <translation type="unfinished"></translation>
+        <translation>3. Skjæremonn:</translation>
     </message>
     <message>
         <source>4. Margin:</source>
@@ -792,19 +792,19 @@
     </message>
     <message>
         <source>Copy/Edit Product</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopier/rediger produkt</translation>
     </message>
     <message>
         <source>Copy and edit an existing product template</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopier og rediger en eksisterende produktmal</translation>
     </message>
     <message>
         <source>New Product</source>
-        <translation type="unfinished"></translation>
+        <translation>Nytt produkt</translation>
     </message>
     <message>
         <source>Create a new product template from scratch</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag en ny produktmal fra bunnen av</translation>
     </message>
 </context>
 <context>
@@ -815,27 +815,27 @@
     </message>
     <message>
         <source>A layout is a set of labels or cards that can be arranged in a simple grid.  Most products only need one layout, as in the first example below.  The second example illustrates when two layouts are needed.</source>
-        <translation type="unfinished"></translation>
+        <translation>En utforming er et sett med etiketter eller kort som kan ordnes i et enkelt rutenett. De fleste produkter trenger bare én utforming, som i det første eksempelet nedenfor. Det andre eksempelet viser når to utforminger er nødvendig.</translation>
     </message>
     <message>
         <source>Products needing only one layout.</source>
-        <translation type="unfinished"></translation>
+        <translation>Produkter som bare trenger én utforming.</translation>
     </message>
     <message>
         <source>Products needing two layouts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Produkter som trenger to utforminger.</translation>
     </message>
     <message>
         <source>Note: if more than two layouts are required, the product template must be edited manually.</source>
-        <translation type="unfinished"></translation>
+        <translation>Merk: Hvis det trengs mer enn to utforminger, må produktmalen redigeres manuelt.</translation>
     </message>
     <message>
         <source>One layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Én utforming</translation>
     </message>
     <message>
         <source>Two layouts</source>
-        <translation type="unfinished"></translation>
+        <translation>To utforminger</translation>
     </message>
 </context>
 <context>
@@ -846,15 +846,15 @@
     </message>
     <message>
         <source>(e.g. &quot;Mailing Labels,&quot; &quot;Business Cards,&quot; ...)</source>
-        <translation type="unfinished"></translation>
+        <translation>(f.eks. «Adresseetiketter», «Visittkort» …)</translation>
     </message>
     <message>
         <source>Brand:</source>
-        <translation type="unfinished"></translation>
+        <translation>Merke:</translation>
     </message>
     <message>
         <source>Part #:</source>
-        <translation>Del #:</translation>
+        <translation>Varenummer:</translation>
     </message>
     <message>
         <source>Description:</source>
@@ -862,11 +862,11 @@
     </message>
     <message>
         <source>(e.g. 8163A)</source>
-        <translation type="unfinished"></translation>
+        <translation>(f.eks. 8163A)</translation>
     </message>
     <message>
         <source>(e.g. Avery, Acme, ...)</source>
-        <translation type="unfinished"></translation>
+        <translation>(f.eks. Avery, Acme …)</translation>
     </message>
 </context>
 <context>
@@ -877,23 +877,23 @@
     </message>
     <message>
         <source>Number across (nx):</source>
-        <translation type="unfinished"></translation>
+        <translation>Antall bortover (nx):</translation>
     </message>
     <message>
         <source>Number down (ny):</source>
-        <translation type="unfinished"></translation>
+        <translation>Antall nedover (ny):</translation>
     </message>
     <message>
         <source>Distance from left edge (x0):</source>
-        <translation type="unfinished"></translation>
+        <translation>Avstand fra venstre kant (x0):</translation>
     </message>
     <message>
         <source>Horizontal pitch (dx):</source>
-        <translation type="unfinished"></translation>
+        <translation>Horisontal senteravstand (dx):</translation>
     </message>
     <message>
         <source>Vertical pitch (dy):</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertikal senteravstand (dy):</translation>
     </message>
     <message>
         <source>Print test sheet</source>
@@ -901,7 +901,7 @@
     </message>
     <message>
         <source>Distance from top edge (y0):</source>
-        <translation type="unfinished"></translation>
+        <translation>Avstand fra øvre kant (y0):</translation>
     </message>
 </context>
 <context>
@@ -939,11 +939,11 @@
     </message>
     <message>
         <source>4. Horizontal waste:</source>
-        <translation type="unfinished"></translation>
+        <translation>4. Horisontal skjæremonn:</translation>
     </message>
     <message>
         <source>3. Corner radius</source>
-        <translation type="unfinished"></translation>
+        <translation>3. Hjørneradius</translation>
     </message>
     <message>
         <source>6. Margin:</source>
@@ -951,7 +951,7 @@
     </message>
     <message>
         <source>5. Vertical waste:</source>
-        <translation type="unfinished"></translation>
+        <translation>5. Vertikal skjæremonn:</translation>
     </message>
 </context>
 <context>
@@ -966,11 +966,11 @@
     </message>
     <message>
         <source>1. Radius:</source>
-        <translation type="unfinished"></translation>
+        <translation>1. Radius:</translation>
     </message>
     <message>
         <source>2. Waste:</source>
-        <translation type="unfinished"></translation>
+        <translation>2. Skjæremonn:</translation>
     </message>
 </context>
 <context>
@@ -981,7 +981,7 @@
     </message>
     <message>
         <source>Rectangular or square (can have rounded corners)</source>
-        <translation type="unfinished"></translation>
+        <translation>Rektangulær eller kvadratisk (kan ha avrundede hjørner)</translation>
     </message>
     <message>
         <source>Round</source>
@@ -989,11 +989,11 @@
     </message>
     <message>
         <source>Elliptical</source>
-        <translation>Eliptisk</translation>
+        <translation>Elliptisk</translation>
     </message>
     <message>
         <source>CD/DVD (including credit card CDs)</source>
-        <translation type="unfinished"></translation>
+        <translation>CD/DVD (inkludert CD-er i kredittkortformat)</translation>
     </message>
 </context>
 <context>
@@ -1004,23 +1004,23 @@
     </message>
     <message>
         <source>Distance from left edge (x0):</source>
-        <translation type="unfinished"></translation>
+        <translation>Avstand fra venstre kant (x0):</translation>
     </message>
     <message>
         <source>Number down (ny):</source>
-        <translation type="unfinished"></translation>
+        <translation>Antall nedover (ny):</translation>
     </message>
     <message>
         <source>Number across (nx):</source>
-        <translation type="unfinished"></translation>
+        <translation>Antall bortover (nx):</translation>
     </message>
     <message>
         <source>Horizontal pitch (dx):</source>
-        <translation type="unfinished"></translation>
+        <translation>Horisontal senteravstand (dx):</translation>
     </message>
     <message>
         <source>Vertical pitch (dy):</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertikal senteravstand (dy):</translation>
     </message>
     <message>
         <source>Print test sheet</source>
@@ -1028,7 +1028,7 @@
     </message>
     <message>
         <source>Distance from top edge (y0):</source>
-        <translation type="unfinished"></translation>
+        <translation>Avstand fra øvre kant (y0):</translation>
     </message>
 </context>
 <context>
@@ -1058,11 +1058,11 @@
     <name>glabels::AboutDialog</name>
     <message>
         <source>Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Versjon</translation>
     </message>
     <message>
         <source>A program to create labels and business cards.</source>
-        <translation type="unfinished"></translation>
+        <translation>Et program for å lage etiketter og visittkort.</translation>
     </message>
     <message>
         <source>gLabels is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</source>
@@ -1096,31 +1096,31 @@
     <name>glabels::File</name>
     <message>
         <source>gLabels - Open Project</source>
-        <translation type="unfinished"></translation>
+        <translation>gLabels - Åpne prosjekt</translation>
     </message>
     <message>
         <source>glabels files (*.glabels);;All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>gLabels-filer (*.glabels);;Alle filer (*)</translation>
     </message>
     <message>
         <source>Unable to open &quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan ikke åpne «</translation>
     </message>
     <message>
         <source>&quot;.</source>
-        <translation>&quot;.</translation>
+        <translation>».</translation>
     </message>
     <message>
         <source>gLabels - Save Project As</source>
-        <translation type="unfinished"></translation>
+        <translation>gLabels - Lagre prosjekt som</translation>
     </message>
     <message>
         <source>Save Label As</source>
-        <translation type="unfinished"></translation>
+        <translation>Lagre etikett som</translation>
     </message>
     <message>
         <source>%1 already exists.</source>
-        <translation>%1 eksisterer allerede.</translation>
+        <translation>%1 finnes allerede.</translation>
     </message>
     <message>
         <source>Do you want to replace it?</source>
@@ -1146,7 +1146,7 @@
     </message>
     <message>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediger</translation>
     </message>
     <message>
         <source>Properties</source>
@@ -1154,7 +1154,7 @@
     </message>
     <message>
         <source>Merge</source>
-        <translation type="unfinished"></translation>
+        <translation>Flett</translation>
     </message>
     <message>
         <source>Print</source>
@@ -1162,59 +1162,59 @@
     </message>
     <message>
         <source>&amp;New...</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Ny …</translation>
     </message>
     <message>
         <source>Create a new gLabels project</source>
-        <translation type="unfinished"></translation>
+        <translation>Opprett et nytt gLabels-prosjekt</translation>
     </message>
     <message>
         <source>&amp;Open...</source>
-        <translation type="unfinished"></translation>
+        <translation>Å&amp;pne …</translation>
     </message>
     <message>
         <source>Open an existing gLabels project</source>
-        <translation type="unfinished"></translation>
+        <translation>Åpne et eksisterende gLabels-prosjekt</translation>
     </message>
     <message>
         <source>&amp;Save</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Lagre</translation>
     </message>
     <message>
         <source>Save current gLabels project</source>
-        <translation type="unfinished"></translation>
+        <translation>Lagre gjeldende gLabels-prosjekt</translation>
     </message>
     <message>
         <source>Save &amp;As...</source>
-        <translation type="unfinished"></translation>
+        <translation>Lagre s&amp;om …</translation>
     </message>
     <message>
         <source>Save current gLabels project to a different name</source>
-        <translation type="unfinished"></translation>
+        <translation>Lagre gjeldende gLabels-prosjekt under et annet navn</translation>
     </message>
     <message>
         <source>&amp;Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Rediger</translation>
     </message>
     <message>
         <source>Select project Edit mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg redigeringsmodus for prosjektet</translation>
     </message>
     <message>
         <source>P&amp;roperties</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Egenskaper</translation>
     </message>
     <message>
         <source>Select project Properties mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg egenskapsmodus for prosjektet</translation>
     </message>
     <message>
         <source>&amp;Merge</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Flett</translation>
     </message>
     <message>
         <source>Select project Merge mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg flettemodus for prosjektet</translation>
     </message>
     <message>
         <source>&amp;Print</source>
@@ -1222,15 +1222,15 @@
     </message>
     <message>
         <source>Select project Print mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg utskriftsmodus for prosjektet</translation>
     </message>
     <message>
         <source>Product Template &amp;Designer...</source>
-        <translation type="unfinished"></translation>
+        <translation>Veiviser for pro&amp;duktmaler …</translation>
     </message>
     <message>
         <source>Create custom templates</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag egendefinerte maler</translation>
     </message>
     <message>
         <source>&amp;Close</source>
@@ -1238,15 +1238,15 @@
     </message>
     <message>
         <source>Close the current window</source>
-        <translation type="unfinished"></translation>
+        <translation>Lukk gjeldende vindu</translation>
     </message>
     <message>
         <source>E&amp;xit</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Avslutt</translation>
     </message>
     <message>
         <source>Exit glabels</source>
-        <translation type="unfinished"></translation>
+        <translation>Avslutt gLabels</translation>
     </message>
     <message>
         <source>Undo</source>
@@ -1278,7 +1278,7 @@
     </message>
     <message>
         <source>Paste the clipboard</source>
-        <translation>Lim inn utklippstavlen</translation>
+        <translation>Lim inn fra utklippstavlen</translation>
     </message>
     <message>
         <source>&amp;Delete</source>
@@ -1286,7 +1286,7 @@
     </message>
     <message>
         <source>Delete the selected objects</source>
-        <translation>Slett valgte objekter</translation>
+        <translation>Slett de valgte objektene</translation>
     </message>
     <message>
         <source>Select &amp;All</source>
@@ -1322,7 +1322,7 @@
     </message>
     <message>
         <source>Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Redigering</translation>
     </message>
     <message>
         <source>Change visibility of editor toolbar in current window</source>
@@ -1334,15 +1334,15 @@
     </message>
     <message>
         <source>Change visibility of the grid in current window</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis eller skjul rutenettet i gjeldende vindu</translation>
     </message>
     <message>
         <source>Markup</source>
-        <translation type="unfinished"></translation>
+        <translation>Hjelpelinjer</translation>
     </message>
     <message>
         <source>Change visibility of markup lines in current window</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis eller skjul hjelpelinjer i gjeldende vindu</translation>
     </message>
     <message>
         <source>Zoom &amp;In</source>
@@ -1366,7 +1366,7 @@
     </message>
     <message>
         <source>Restore scale to 100%</source>
-        <translation>Gjenopprett skalering til 100%</translation>
+        <translation>Gjenopprett skalering til 100 %</translation>
     </message>
     <message>
         <source>Zoom to &amp;Fit</source>
@@ -1374,7 +1374,7 @@
     </message>
     <message>
         <source>Set scale to fit window</source>
-        <translation>Sett skalering til å passe i vinduet</translation>
+        <translation>Tilpass skaleringen til vinduet</translation>
     </message>
     <message>
         <source>Select Mode</source>
@@ -1398,7 +1398,7 @@
     </message>
     <message>
         <source>Create box object</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag boksobjekt</translation>
     </message>
     <message>
         <source>Line</source>
@@ -1414,7 +1414,7 @@
     </message>
     <message>
         <source>Create ellipse/circle object</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag ellipse-/sirkelobjekt</translation>
     </message>
     <message>
         <source>Image</source>
@@ -1454,7 +1454,7 @@
     </message>
     <message>
         <source>Rotate object(s) 90 degrees counter-clockwise</source>
-        <translation type="unfinished"></translation>
+        <translation>Roter objekt(er) 90 grader mot klokken</translation>
     </message>
     <message>
         <source>Rotate Right</source>
@@ -1462,7 +1462,7 @@
     </message>
     <message>
         <source>Rotate object(s) 90 degrees clockwise</source>
-        <translation type="unfinished"></translation>
+        <translation>Roter objekt(er) 90 grader med klokken</translation>
     </message>
     <message>
         <source>Flip Horizontally</source>
@@ -1470,7 +1470,7 @@
     </message>
     <message>
         <source>Flip object(s) horizontally</source>
-        <translation type="unfinished"></translation>
+        <translation>Vend objekt(er) horisontalt</translation>
     </message>
     <message>
         <source>Flip Vertically</source>
@@ -1478,7 +1478,7 @@
     </message>
     <message>
         <source>Flip object(s) vertically</source>
-        <translation type="unfinished"></translation>
+        <translation>Vend objekt(er) vertikalt</translation>
     </message>
     <message>
         <source>Align Left</source>
@@ -1486,7 +1486,7 @@
     </message>
     <message>
         <source>Align objects to left edges</source>
-        <translation>Juster objekter til venstre kant</translation>
+        <translation>Juster objekter etter venstre kant</translation>
     </message>
     <message>
         <source>Align Center</source>
@@ -1494,7 +1494,7 @@
     </message>
     <message>
         <source>Align objects to horizontal centers</source>
-        <translation type="unfinished"></translation>
+        <translation>Juster objekter etter horisontalt midtpunkt</translation>
     </message>
     <message>
         <source>Align Right</source>
@@ -1502,7 +1502,7 @@
     </message>
     <message>
         <source>Align objects to right edges</source>
-        <translation type="unfinished"></translation>
+        <translation>Juster objekter etter høyre kant</translation>
     </message>
     <message>
         <source>Align Top</source>
@@ -1510,7 +1510,7 @@
     </message>
     <message>
         <source>Align objects to top edges</source>
-        <translation type="unfinished"></translation>
+        <translation>Juster objekter etter øvre kant</translation>
     </message>
     <message>
         <source>Align Middle</source>
@@ -1518,15 +1518,15 @@
     </message>
     <message>
         <source>Align objects to vertical centers</source>
-        <translation type="unfinished"></translation>
+        <translation>Juster objekter etter vertikalt midtpunkt</translation>
     </message>
     <message>
         <source>Align Bottom</source>
-        <translation>Juster nederst</translation>
+        <translation>Bunnjuster</translation>
     </message>
     <message>
         <source>Align objects to bottom edges</source>
-        <translation type="unfinished"></translation>
+        <translation>Juster objekter etter nedre kant</translation>
     </message>
     <message>
         <source>Center Horizontally</source>
@@ -1534,7 +1534,7 @@
     </message>
     <message>
         <source>Horizontally center objects in label</source>
-        <translation type="unfinished"></translation>
+        <translation>Sentrer objekter horisontalt på etiketten</translation>
     </message>
     <message>
         <source>Center Vertically</source>
@@ -1542,7 +1542,7 @@
     </message>
     <message>
         <source>Vertically center objects in label</source>
-        <translation type="unfinished"></translation>
+        <translation>Sentrer objekter vertikalt på etiketten</translation>
     </message>
     <message>
         <source>&amp;Contents...</source>
@@ -1550,7 +1550,7 @@
     </message>
     <message>
         <source>Open gLabels manual</source>
-        <translation type="unfinished"></translation>
+        <translation>Åpne brukerhåndboken for gLabels</translation>
     </message>
     <message>
         <source>&amp;About...</source>
@@ -1558,7 +1558,7 @@
     </message>
     <message>
         <source>About gLabels</source>
-        <translation>Om glabels</translation>
+        <translation>Om gLabels</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -1570,7 +1570,7 @@
     </message>
     <message>
         <source>Toolbars</source>
-        <translation type="unfinished"></translation>
+        <translation>Verktøylinjer</translation>
     </message>
     <message>
         <source>&amp;Objects</source>
@@ -1594,7 +1594,7 @@
     </message>
     <message>
         <source>Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Sentrer</translation>
     </message>
     <message>
         <source>&amp;Help</source>
@@ -1602,7 +1602,7 @@
     </message>
     <message>
         <source>&amp;Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Redigering</translation>
     </message>
     <message>
         <source>(modified)</source>
@@ -1610,7 +1610,7 @@
     </message>
     <message>
         <source>Save changes to project &quot;%1&quot; before closing?</source>
-        <translation type="unfinished"></translation>
+        <translation>Lagre endringer i prosjektet «%1» før det lukkes?</translation>
     </message>
     <message>
         <source>Your changes will be lost if you don&apos;t save them.</source>
@@ -1618,7 +1618,7 @@
     </message>
     <message>
         <source>Save project?</source>
-        <translation type="unfinished"></translation>
+        <translation>Lagre prosjektet?</translation>
     </message>
     <message>
         <source>Paste</source>
@@ -1630,38 +1630,38 @@
     </message>
     <message>
         <source>Create Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag tekst</translation>
     </message>
     <message>
         <source>Create Box</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag boks</translation>
     </message>
     <message>
         <source>Create Line</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag linje</translation>
     </message>
     <message>
         <source>Create Ellipse</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag ellipse</translation>
     </message>
     <message>
         <source>Create Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag bilde</translation>
     </message>
     <message>
         <source>Create Barcode</source>
-        <translation type="unfinished"></translation>
+        <translation>Lag strekkode</translation>
     </message>
 </context>
 <context>
     <name>glabels::MergeView</name>
     <message>
         <source>Merge</source>
-        <translation type="unfinished"></translation>
+        <translation>Flett</translation>
     </message>
     <message>
         <source>Select merge file</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg flettefil</translation>
     </message>
     <message>
         <source>All files (*)</source>
@@ -1676,7 +1676,7 @@
     </message>
     <message>
         <source>No fill</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingen fyll</translation>
     </message>
     <message>
         <source>Default</source>
@@ -1692,7 +1692,7 @@
     </message>
     <message>
         <source>Original size</source>
-        <translation type="unfinished"></translation>
+        <translation>Opprinnelig størrelse</translation>
     </message>
     <message>
         <source>Box object properties</source>
@@ -1756,7 +1756,7 @@
     </message>
     <message>
         <source>Image files (*.png *.jpg *.jpeg *.gif *.bmp *.pbm *.pgm *.ppm *.xbm *.xpm *.svg)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bildefiler (*.png *.jpg *.jpeg *.gif *.bmp *.pbm *.pgm *.ppm *.xbm *.xpm *.svg)</translation>
     </message>
     <message>
         <source>All files (*)</source>
@@ -1804,11 +1804,11 @@
     </message>
     <message>
         <source>gLabels - Select image file</source>
-        <translation type="unfinished"></translation>
+        <translation>gLabels - Velg bildefil</translation>
     </message>
     <message>
         <source>Set image</source>
-        <translation>Sett bilde</translation>
+        <translation>Angi bilde</translation>
     </message>
     <message>
         <source>Move</source>
@@ -1835,7 +1835,7 @@
     </message>
     <message>
         <source>(Will print a total of %1 items on %2 pages.)</source>
-        <translation type="unfinished"></translation>
+        <translation>(Skriver ut totalt %1 enheter på %2 sider.)</translation>
     </message>
 </context>
 <context>
@@ -1846,11 +1846,11 @@
     </message>
     <message>
         <source>Product Rotate</source>
-        <translation type="unfinished"></translation>
+        <translation>Roter produkt</translation>
     </message>
     <message>
         <source>Change Product</source>
-        <translation type="unfinished"></translation>
+        <translation>Bytt produkt</translation>
     </message>
 </context>
 <context>
@@ -1864,26 +1864,26 @@
     <name>glabels::TemplateDesigner</name>
     <message>
         <source>Product Template Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>Veiviser for produktmaler</translation>
     </message>
     <message>
         <source>Copy</source>
-        <translation>Kopier</translation>
+        <translation>Kopi</translation>
     </message>
 </context>
 <context>
     <name>glabels::TemplateDesignerApplyPage</name>
     <message>
         <source>Save Product Template</source>
-        <translation type="unfinished"></translation>
+        <translation>Lagre produktmal</translation>
     </message>
     <message>
         <source>Click &quot;Save&quot; to save your custom product template!</source>
-        <translation type="unfinished"></translation>
+        <translation>Klikk «Lagre» for å lagre den egendefinerte produktmalen!</translation>
     </message>
     <message>
         <source>User product template (%1 %2) already exists.</source>
-        <translation type="unfinished"></translation>
+        <translation>Brukerens produktmal (%1 %2) finnes allerede.</translation>
     </message>
     <message>
         <source>Do you want to replace it?</source>
@@ -1894,22 +1894,22 @@
     <name>glabels::TemplateDesignerCdPage</name>
     <message>
         <source>Product Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Produktstørrelse</translation>
     </message>
     <message>
         <source>Please adjust the size parameters of a single product item.</source>
-        <translation type="unfinished"></translation>
+        <translation>Juster størrelsesparameterne for én enkelt produktenhet.</translation>
     </message>
 </context>
 <context>
     <name>glabels::TemplateDesignerEllipsePage</name>
     <message>
         <source>Product Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Produktstørrelse</translation>
     </message>
     <message>
         <source>Please adjust the size parameters of a single product item.</source>
-        <translation type="unfinished"></translation>
+        <translation>Juster størrelsesparameterne for én enkelt produktenhet.</translation>
     </message>
 </context>
 <context>
@@ -1920,7 +1920,7 @@
     </message>
     <message>
         <source>Welcome to the gLabels Product Template Designer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Velkommen til gLabels-veiviseren for produktmaler.</translation>
     </message>
 </context>
 <context>
@@ -1931,7 +1931,7 @@
     </message>
     <message>
         <source>Please select the number of layouts required.</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg hvor mange utforminger som trengs.</translation>
     </message>
 </context>
 <context>
@@ -1942,11 +1942,11 @@
     </message>
     <message>
         <source>Please enter the following identifying information about the product.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fyll inn følgende opplysninger som identifiserer produktet.</translation>
     </message>
     <message>
         <source>Brand and part number match an existing built-in product template!</source>
-        <translation type="unfinished"></translation>
+        <translation>Merke og varenummer samsvarer med en eksisterende innebygd produktmal!</translation>
     </message>
 </context>
 <context>
@@ -1957,7 +1957,7 @@
     </message>
     <message>
         <source>Please enter parameters for your single layout.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fyll inn parametere for utformingen.</translation>
     </message>
 </context>
 <context>
@@ -1968,7 +1968,7 @@
     </message>
     <message>
         <source>Please select the product page size.</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg sidestørrelse for produktet.</translation>
     </message>
     <message>
         <source>Other</source>
@@ -1979,44 +1979,44 @@
     <name>glabels::TemplateDesignerRectPage</name>
     <message>
         <source>Product Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Produktstørrelse</translation>
     </message>
     <message>
         <source>Please adjust the size parameters of a single product item.</source>
-        <translation type="unfinished"></translation>
+        <translation>Juster størrelsesparameterne for én enkelt produktenhet.</translation>
     </message>
 </context>
 <context>
     <name>glabels::TemplateDesignerRoundPage</name>
     <message>
         <source>Product Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Produktstørrelse</translation>
     </message>
     <message>
         <source>Please adjust the size parameters of a single product item.</source>
-        <translation type="unfinished"></translation>
+        <translation>Juster størrelsesparameterne for én enkelt produktenhet.</translation>
     </message>
 </context>
 <context>
     <name>glabels::TemplateDesignerShapePage</name>
     <message>
         <source>Product Shape</source>
-        <translation type="unfinished"></translation>
+        <translation>Produktform</translation>
     </message>
     <message>
         <source>Please select the basic product shape.</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg produktets grunnform.</translation>
     </message>
 </context>
 <context>
     <name>glabels::TemplateDesignerTwoLayoutPage</name>
     <message>
         <source>Layouts</source>
-        <translation type="unfinished"></translation>
+        <translation>Utforminger</translation>
     </message>
     <message>
         <source>Please enter parameters for your two layouts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fyll inn parametere for de to utformingene.</translation>
     </message>
 </context>
 <context>
@@ -2135,7 +2135,7 @@
     </message>
     <message>
         <source>Interleaved 2 of 5</source>
-        <translation type="unfinished"></translation>
+        <translation>Interleaved 2 of 5</translation>
     </message>
     <message>
         <source>Codabar</source>
@@ -2159,19 +2159,19 @@
     </message>
     <message>
         <source>Australia Post Reply Paid</source>
-        <translation type="unfinished"></translation>
+        <translation>Australia Post Reply Paid</translation>
     </message>
     <message>
         <source>Australia Post Route Code</source>
-        <translation type="unfinished"></translation>
+        <translation>Australia Post Route Code</translation>
     </message>
     <message>
         <source>Australia Post Redirect</source>
-        <translation type="unfinished"></translation>
+        <translation>Australia Post Redirect</translation>
     </message>
     <message>
         <source>Aztec Code</source>
-        <translation type="unfinished"></translation>
+        <translation>Aztec Code</translation>
     </message>
     <message>
         <source>Aztec Rune</source>
@@ -2195,15 +2195,15 @@
     </message>
     <message>
         <source>Code 2 of 5 IATA</source>
-        <translation type="unfinished"></translation>
+        <translation>Code 2 of 5 IATA</translation>
     </message>
     <message>
         <source>Code 2 of 5 Data Logic</source>
-        <translation type="unfinished"></translation>
+        <translation>Code 2 of 5 Data Logic</translation>
     </message>
     <message>
         <source>Code 32 (Italian Pharmacode)</source>
-        <translation type="unfinished"></translation>
+        <translation>Code 32 (italiensk Pharmacode)</translation>
     </message>
     <message>
         <source>Code 49</source>
@@ -2291,11 +2291,11 @@
     </message>
     <message>
         <source>Japanese Postal</source>
-        <translation type="unfinished"></translation>
+        <translation>Japansk post</translation>
     </message>
     <message>
         <source>Korean Postal</source>
-        <translation type="unfinished"></translation>
+        <translation>Koreansk post</translation>
     </message>
     <message>
         <source>LOGMARS</source>
@@ -2343,7 +2343,7 @@
     </message>
     <message>
         <source>Pharmacode 2-track</source>
-        <translation type="unfinished"></translation>
+        <translation>Pharmacode med to spor</translation>
     </message>
     <message>
         <source>Pharmazentral Nummer (PZN)</source>
@@ -2375,11 +2375,11 @@
     </message>
     <message>
         <source>Australia Post Standard</source>
-        <translation type="unfinished"></translation>
+        <translation>Australia Post Standard</translation>
     </message>
     <message>
         <source>Code 128 (Mode C suppression)</source>
-        <translation type="unfinished"></translation>
+        <translation>Code 128 (uten modus C)</translation>
     </message>
 </context>
 <context>
@@ -2397,7 +2397,7 @@
     </message>
     <message>
         <source>Invalid barcode data</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugyldige strekkodedata</translation>
     </message>
 </context>
 <context>
@@ -2411,11 +2411,11 @@
     <name>main</name>
     <message>
         <source>gLabels Label Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>gLabels etikettprogram</translation>
     </message>
     <message>
         <source>gLabels project files to open, optionally.</source>
-        <translation type="unfinished"></translation>
+        <translation>gLabels-prosjektfiler som skal åpnes (valgfritt).</translation>
     </message>
 </context>
 </TS>
