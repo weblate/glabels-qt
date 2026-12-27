@@ -242,7 +242,7 @@
     <name>MergeView</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>Source</source>
@@ -277,7 +277,7 @@
     <name>ObjectEditor</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>Object properties</source>
@@ -385,7 +385,7 @@
     </message>
     <message>
         <source>Select Merge Field...</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg flettefelt …</translation>
     </message>
     <message>
         <source>Line/Fill</source>
@@ -476,7 +476,7 @@
     </message>
     <message>
         <source>Select locale specific behavior.</source>
-        <translation type="unfinished"></translation>
+        <translation>Velg regionspesifikk oppførsel.</translation>
     </message>
     <message>
         <source>Units</source>
@@ -507,7 +507,7 @@
     <name>PrintView</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>Page</source>
@@ -531,15 +531,15 @@
     </message>
     <message>
         <source>Start on position:</source>
-        <translation type="unfinished"></translation>
+        <translation>Start på posisjon:</translation>
     </message>
     <message>
         <source>on 1st page</source>
-        <translation type="unfinished"></translation>
+        <translation>på første side</translation>
     </message>
     <message>
         <source>Print options</source>
-        <translation type="unfinished"></translation>
+        <translation>Utskriftsalternativer</translation>
     </message>
     <message>
         <source>print outlines</source>
@@ -562,7 +562,7 @@
     <name>PropertiesView</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>Product</source>
@@ -598,7 +598,7 @@
     </message>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select another product for this gLabels project.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Velg et annet produkt for dette gLabels-prosjektet.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Change product</source>
@@ -688,7 +688,7 @@
     <name>StartupView</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>Welcome to gLabels.  Let&apos;s get started:</source>
@@ -696,7 +696,7 @@
     </message>
     <message>
         <source>New Project</source>
-        <translation type="unfinished"></translation>
+        <translation>Nytt prosjekt</translation>
     </message>
     <message>
         <source>Create a new blank gLabels project</source>
@@ -704,7 +704,7 @@
     </message>
     <message>
         <source>Open Project</source>
-        <translation type="unfinished"></translation>
+        <translation>Åpne prosjekt</translation>
     </message>
     <message>
         <source>Open an existing gLabels project</source>
@@ -715,7 +715,7 @@
     <name>TemplateDesignerApplyPage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>You have completed the gLabels Product Template Designer.  If you wish to accept and save your product template, click &quot;Save.&quot;</source>
@@ -730,7 +730,7 @@
     <name>TemplateDesignerCdPage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>6. Margin:</source>
@@ -761,7 +761,7 @@
     <name>TemplateDesignerEllipsePage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>2. Height:</source>
@@ -784,11 +784,11 @@
     <name>TemplateDesignerIntroPage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This dialog will help you create a custom product template. Let&apos;s get started:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Denne dialogen hjelper deg å lage en egendefinert produktmal. La oss komme i gang:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Copy/Edit Product</source>
@@ -811,7 +811,7 @@
     <name>TemplateDesignerNLayoutsPage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>A layout is a set of labels or cards that can be arranged in a simple grid.  Most products only need one layout, as in the first example below.  The second example illustrates when two layouts are needed.</source>
@@ -842,7 +842,7 @@
     <name>TemplateDesignerNamePage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>(e.g. &quot;Mailing Labels,&quot; &quot;Business Cards,&quot; ...)</source>
@@ -873,7 +873,7 @@
     <name>TemplateDesignerOneLayoutPage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>Number across (nx):</source>
@@ -908,7 +908,7 @@
     <name>TemplateDesignerPageSizePage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>Page size:</source>
@@ -927,7 +927,7 @@
     <name>TemplateDesignerRectPage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>2. Height:</source>
@@ -958,7 +958,7 @@
     <name>TemplateDesignerRoundPage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>3. Margin</source>
@@ -977,7 +977,7 @@
     <name>TemplateDesignerShapePage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>Rectangular or square (can have rounded corners)</source>
@@ -1000,7 +1000,7 @@
     <name>TemplateDesignerTwoLayoutPage</name>
     <message>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Skjema</translation>
     </message>
     <message>
         <source>Distance from left edge (x0):</source>
@@ -1081,7 +1081,7 @@
     </message>
     <message>
         <source>Merge key...</source>
-        <translation type="unfinished"></translation>
+        <translation>Flettenøkkel …</translation>
     </message>
     <message>
         <source>Custom Color</source>
@@ -1318,7 +1318,7 @@
     </message>
     <message>
         <source>Change visibility of file toolbar in current window</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis eller skjul filverktøylinjen i gjeldende vindu</translation>
     </message>
     <message>
         <source>Editor</source>
@@ -1326,7 +1326,7 @@
     </message>
     <message>
         <source>Change visibility of editor toolbar in current window</source>
-        <translation type="unfinished"></translation>
+        <translation>Vis eller skjul redigeringsverktøylinjen i gjeldende vindu</translation>
     </message>
     <message>
         <source>Grid</source>
@@ -1684,11 +1684,11 @@
     </message>
     <message>
         <source>Insert Field</source>
-        <translation type="unfinished"></translation>
+        <translation>Sett inn felt</translation>
     </message>
     <message>
         <source>Key</source>
-        <translation type="unfinished"></translation>
+        <translation>Nøkkel</translation>
     </message>
     <message>
         <source>Original size</source>
@@ -2175,7 +2175,7 @@
     </message>
     <message>
         <source>Aztec Rune</source>
-        <translation type="unfinished"></translation>
+        <translation>Aztec Rune</translation>
     </message>
     <message>
         <source>Code One</source>
@@ -2191,7 +2191,7 @@
     </message>
     <message>
         <source>Code 2 of 5 Matrix</source>
-        <translation type="unfinished"></translation>
+        <translation>Code 2 of 5 Matrix</translation>
     </message>
     <message>
         <source>Code 2 of 5 IATA</source>
